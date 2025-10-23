@@ -15,7 +15,10 @@ import com.google.firebase.ktx.Firebase
 import com.example.firebasecrud.R
 import com.example.firebasecrud.adapter.MovieAdapter
 import com.example.firebasecrud.model.Movie
-
+//Pengerjaan terakhir : 22/10/2025 17:00
+//NIM                 : 10122343
+//NAMA                : Indra Permana
+//KELAS               : PA-4
 class MainActivity : AppCompatActivity() {
 
     private lateinit var recyclerViewMovies: RecyclerView
